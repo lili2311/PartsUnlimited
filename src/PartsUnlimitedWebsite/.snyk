@@ -10,4 +10,14 @@ ignore:
     - grunt-bower-task > lodash:
   'npm:deep-extend:20180409':
     - grunt-bower-task > bower-json > deep-extend:
+  SNYK-DOTNET-MICROSOFTNETCOREAPP-173690:
+    - Microsoft.NETCore.App:
+  SNYK-DOTNET-MICROSOFTASPNETCORE-174184:
+    - Microsoft.AspNetCore.All > Microsoft.AspNetCore:
+  SNYK-DOTNET-MICROSOFTNETCOREAPP-72895:
+    - Microsoft.NETCore.App:
+  SNYK-DOTNET-MICROSOFTASPNETCOREALL-72897:
+    - Microsoft.AspNetCore.All:
+  SNYK-DOTNET-MICROSOFTNETCOREAPP-173754:
+    - Microsoft.NETCore.App:
 patch: {}
