@@ -36,6 +36,6 @@
     }
   },
   "ConnectionStrings": {
-    "DefaultConnectionString": ""
+    "DefaultConnectionString": "Server=tcp:gdbc2019-pudncoreserver-rvo.database.windows.net,1433;Initial Catalog=PartsUnlimitedDB;Persist Security Info=False;User ID=gdbcuser;Password=GDBC2Secret;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   }
 }
